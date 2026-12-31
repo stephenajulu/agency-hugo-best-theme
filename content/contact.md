@@ -5,38 +5,45 @@ sections:
   - type: form_section
     section_id: contact-form
     content: >-
-      Let’s build something great together.<br>
+      ### Let’s make something worthwhile
 
-      Complete our contact form or send us an email at
-      [email@example.com](mailto:email@example.com).
+
+      An interesting question, an ambitious idea, an unconventional challenge.
+      Every worthwhile project starts somewhere, and curiosity is reason enough
+      to write.
+
+
+      Direct: [hello@ajul-labs.co](mailto:alungje73@gmail.com).
 
 
       ***
 
 
-      ## Our Offices
+      ### What to include
 
 
-      ### San Francisco
+      - What you are trying to make or understand
 
-      1234 Some St.<br>
+      - Why it matters now
 
-      San Francisco, CA 12345<br>
+      - What stage it has reached
 
-      1-234-556-7890<br>
-
-      [Get directions &rarr;](https://goo.gl/maps/eh6fn7JjMS4vYs337)
+      - Anything you have already tried
 
 
-      ### New York
+      ***
 
-      1234 Some St.<br>
 
-      New York, NY 12345<br>
+      Enquiries are read personally, usually within a few working days.
 
-      1-234-556-7890<br>
 
-      [Get directions &rarr;](https://goo.gl/maps/eh6fn7JjMS4vYs337)
+      Not every enquiry is accepted. Capacity is small, and the work has to be
+      interesting.
+
+
+      Anyone is welcome to write: researchers, students, founders,
+      institutions, or the simply curious.
+
     form_id: contactForm
     form_action: /thank-you
     form_fields:
@@ -52,40 +59,53 @@ sections:
         is_required: true
       - input_type: select
         name: subject
-        label: What services are you looking for?
+        label: What is your enquiry about?
         default_value: Please select
         options:
-          - Branding
-          - Design
-          - Digital
+          - General Enquiries
+          - Project Commission
+          - Research Collaboration
+          - Product or Venture
+          - Partnership
+          - Something Else
       - input_type: textarea
         name: message
         label: Message
         default_value: Your message
+        is_required: true
       - input_type: checkbox
         name: consent
         label: >-
-          I understand that this form is storing my submitted information so I
-          can be contacted.
+          I understand that the information I submit will be used to respond
+          to my enquiry.
     submit_label: Send Message
 seo:
-  title: Contact
-  description: This is the contact page
+  title: Contact — Ajul Labs
+  description: >-
+    Start a conversation with Ajul Labs: project commissions, research
+    collaborations, product and venture interest, partnerships, or simply
+    an interesting question.
   extra:
     - name: 'og:type'
       value: website
       keyName: property
     - name: 'og:title'
-      value: Contact
+      value: Contact — Ajul Labs
       keyName: property
     - name: 'og:description'
-      value: This is the contact page
+      value: >-
+        Start a conversation with Ajul Labs: project commissions, research
+        collaborations, product and venture interest, partnerships, or simply
+        an interesting question.
       keyName: property
     - name: 'twitter:card'
       value: summary
     - name: 'twitter:title'
-      value: Contact
+      value: Contact — Ajul Labs
     - name: 'twitter:description'
-      value: This is the contact page
+      value: >-
+        Start a conversation with Ajul Labs: project commissions, research
+        collaborations, product and venture interest, partnerships, or simply
+        an interesting question.
 layout: advanced
 ---
